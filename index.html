@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFare Tracker | Transport Transparency</title>
+    <style>
+        /* --- CSS Styles --- */
+        :root {
+            --primary-teal: #00796B;
+            --dark-teal: #004D40;
+            --light-gray: #F5F5F5;
+            --text-dark: #333333;
+            --accent-yellow: #FFC107;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #FFFFFF;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #FFFFFF;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-teal);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--primary-teal);
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--light-gray);
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--dark-teal);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            color: #555;
+        }
+
+        .btn {
+            background-color: var(--accent-yellow);
+            color: var(--dark-teal);
+            padding: 0.8rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.2s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #E0A800;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-teal);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 0.5rem;
+            color: var(--dark-teal);
+        }
+
+        /* Mock App UI Preview */
+        .mock-ui {
+            background-color: var(--dark-teal);
+            color: #fff;
+            padding: 3rem 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .phone-frame {
+            width: 300px;
+            height: 600px;
+            background: #222;
+            border-radius: 35px;
+            padding: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            margin-top: 2rem;
+        }
+
+        .phone-screen {
+            background: #fff;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .screen-header {
+            background-color: var(--primary-teal);
+            color: #fff;
+            padding: 1rem;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .route-list {
+            padding: 1rem;
+        }
+
+        .route-item {
+            background: var(--light-gray);
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: #fff;
+            text-align: center;
+            padding: 2rem 5%;
+        }
+
+        footer a {
+            color: var(--accent-yellow);
+            text-decoration: none;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1rem; }
+            header { padding: 1rem; flex-direction: column; gap: 1rem;}
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">SmartFare</a>
+        <nav>
+            <ul>
+                <li><a href="#">Find Route</a></li>
+                <li><a href="#">Report Issue</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Your Route. Your Fare. Clear.</h1>
+        <p>Get real-time fare estimates and reliable route information for transit. Powered by community data.</p>
+        <a href="#" class="btn">Find Your Danfo Route</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">🚏</div>
+            <h3>Live Route Guides</h3>
+            <p>Access verified routes and estimated travel times across Lagos, even in low-bandwidth areas.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Transparent Fares</h3>
+            <p>Know the expected fare range before you board. Avoid surprises and confusing price haggling.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🗣️</div>
+            <h3>Community Powered</h3>
+            <p>Contribute to and benefit from crowdsourced updates on traffic conditions and route changes.</p>
+        </div>
+    </section>
+
+    <section class="mock-ui">
+        <h2 style="color: var(--accent-yellow);">See It In Action</h2>
+        <p>A clean mobile interface designed for speed and simplicity on the go.</p>
+        <div class="phone-frame">
+            <div class="phone-screen">
+                <div class="screen-header">BusFinder Proto</div>
+                <div class="route-list">
+                    <div class="route-item">
+                        <span>Oshodi ↔ CMS</span>
+                        <span style="color: var(--primary-teal);">₦500 - ₦700</span>
+                    </div>
+                    <div class="route-item">
+                        <span>CMS ↔ Ajah</span>
+                        <span style="color: var(--primary-teal);">₦800 - ₦1000</span>
+                    </div>
+                    <div class="route-item">
+                        <span>Ikeja ↔ Berger</span>
+                        <span style="color: var(--primary-teal);">₦400 - ₦600</span>
+                    </div>
+                    <div style="text-align: center; margin-top: 2rem; font-size: 0.8rem; color: #888;">
+                        Search Route...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Public Tech Studio Initiative. Helping Nigeria move forward.</p>
+        <p>Built with <a href="https://publictech.studio" target="_blank">AI assistance</a>.</p>
+    </footer>
+
+</body>
+</html>
